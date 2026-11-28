@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nhà Mười Hai Ria, cà phê mèo ở Bình Thạnh</title>
+<meta name="description" content="Quán cà phê có 12 bé mèo được nhận nuôi trong một con hẻm ở Bình Thạnh. Xem bé nào đang thức, đặt khung giờ 60 hoặc 90 phút, nhận nuôi hoặc bảo trợ một bé.">
+<meta name="theme-color" content="#FFF0B3">
+<meta property="og:title" content="Nhà Mười Hai Ria, cà phê mèo">
+<meta property="og:description" content="Mười hai bé mèo, mỗi bé một giờ ngủ. Trang này biết bé nào đang thức.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1789153432911-324e487acc51?auto=format&q=70&w=1200&h=630&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.55">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,100,0..1;1,9..144,400..700,100,0..1&family=Nunito:wght@400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,100,0..1;1,9..144,400..700,100,0..1&family=Nunito:wght@400..800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,100,0..1;1,9..144,400..700,100,0..1&family=Nunito:wght@400..800&display=swap"></noscript>
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1789153432911-324e487acc51?fm=webp&q=72&w=900" imagesrcset="https://images.unsplash.com/photo-1789153432911-324e487acc51?fm=webp&q=72&w=600 600w, https://images.unsplash.com/photo-1789153432911-324e487acc51?fm=webp&q=72&w=900 900w, https://images.unsplash.com/photo-1789153432911-324e487acc51?fm=webp&q=72&w=1200 1200w" imagesizes="(max-width: 860px) 70vw, 34vw" fetchpriority="high">
+<link rel="stylesheet" href="scrollcraft.css">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Tường vôi: vệt nắng qua song sắt hoa, đổi theo núm giờ. Chỉ là nền. -->
+<div class="wall" aria-hidden="true">
+  <div class="wall__wash"></div>
+  <div class="sun"><span class="sun__light"></span><span class="sun__bars"></span></div>
+  <div class="lamp"></div>
+  <div class="wall__dusk"></div>
+  <div class="wall__grain"></div>
+</div>
+
+<a class="skip" href="#noi-dung">Bỏ qua, tới nội dung</a>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top" aria-label="Nhà Mười Hai Ria, về đầu trang">
+    <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+      <path d="M11 22 L13.5 9.5 L20.5 16 Q24 15 27.5 16 L34.5 9.5 L37 22 Q38.5 36 24 38.5 Q9.5 36 11 22 Z" fill="#FFB38A" stroke="#3B1E3A" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M17.5 25 q2.2 2 4.4 0 M26.1 25 q2.2 2 4.4 0" fill="none" stroke="#3B1E3A" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M22.6 29 h2.8 l-1.4 1.6 z" fill="#3B1E3A" stroke="#3B1E3A" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M19 30.5 L4 28 M19 32 L3.5 32.5 M19.5 33.5 L5 37 M29 30.5 L44 28 M29 32 L44.5 32.5 M28.5 33.5 L43 37" stroke="#3B1E3A" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+    <span class="brand__name">Nhà Mười Hai Ria</span>
+  </a>
+
+  <nav class="catdex" aria-label="Danh mục 12 bé">
+    <ol class="catdex__list">
+<!-- @catdex -->
+      <li><a class="catdex__item" href="#be-bo" data-cat="bo"><img src="https://images.unsplash.com/photo-1789153432911-324e487acc51?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55" srcset="https://images.unsplash.com/photo-1789153432911-324e487acc51?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55 64w, https://images.unsplash.com/photo-1789153432911-324e487acc51?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Bơ</span></a></li>
+      <li><a class="catdex__item" href="#be-mit" data-cat="mit"><img src="https://images.unsplash.com/photo-1696995664102-455684f52be0?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.27&amp;fp-y=0.55" srcset="https://images.unsplash.com/photo-1696995664102-455684f52be0?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.27&amp;fp-y=0.55 64w, https://images.unsplash.com/photo-1696995664102-455684f52be0?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.27&amp;fp-y=0.55 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Mít</span></a></li>
+      <li><a class="catdex__item" href="#be-khoi" data-cat="khoi"><img src="https://images.unsplash.com/photo-1653828950828-ff635393f11d?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.55" srcset="https://images.unsplash.com/photo-1653828950828-ff635393f11d?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.55 64w, https://images.unsplash.com/photo-1653828950828-ff635393f11d?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.55 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Khói</span></a></li>
+      <li><a class="catdex__item" href="#be-mun" data-cat="mun"><img src="https://images.unsplash.com/photo-1791024151040-487a9bf03172?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.56&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1791024151040-487a9bf03172?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.56&amp;fp-y=0.5 64w, https://images.unsplash.com/photo-1791024151040-487a9bf03172?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.56&amp;fp-y=0.5 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Mun</span></a></li>
+      <li><a class="catdex__item" href="#be-sua" data-cat="sua"><img src="https://images.unsplash.com/photo-1766187521162-d5860ff53a71?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.72&amp;fp-y=0.55" srcset="https://images.unsplash.com/photo-1766187521162-d5860ff53a71?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.72&amp;fp-y=0.55 64w, https://images.unsplash.com/photo-1766187521162-d5860ff53a71?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.72&amp;fp-y=0.55 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Sữa</span></a></li>
+      <li><a class="catdex__item" href="#be-tieu" data-cat="tieu"><img src="https://images.unsplash.com/photo-1739553622517-0c6ae935b091?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.3&amp;fp-y=0.62" srcset="https://images.unsplash.com/photo-1739553622517-0c6ae935b091?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.3&amp;fp-y=0.62 64w, https://images.unsplash.com/photo-1739553622517-0c6ae935b091?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.3&amp;fp-y=0.62 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Tiêu</span></a></li>
+      <li><a class="catdex__item" href="#be-che" data-cat="che"><img src="https://images.unsplash.com/photo-1698208842175-816639ec9ca3?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.66&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1698208842175-816639ec9ca3?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.66&amp;fp-y=0.5 64w, https://images.unsplash.com/photo-1698208842175-816639ec9ca3?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.66&amp;fp-y=0.5 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Chè</span></a></li>
+      <li><a class="catdex__item" href="#be-bacxiu" data-cat="bacxiu"><img src="https://images.unsplash.com/photo-1568309386325-ef86f13ac533?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.34&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1568309386325-ef86f13ac533?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.34&amp;fp-y=0.5 64w, https://images.unsplash.com/photo-1568309386325-ef86f13ac533?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.34&amp;fp-y=0.5 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Bạc Xỉu</span></a></li>
+      <li><a class="catdex__item" href="#be-muop" data-cat="muop"><img src="https://images.unsplash.com/photo-1762534883024-981d0cc58643?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.52" srcset="https://images.unsplash.com/photo-1762534883024-981d0cc58643?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.52 64w, https://images.unsplash.com/photo-1762534883024-981d0cc58643?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.52 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Mướp</span></a></li>
+      <li><a class="catdex__item" href="#be-me" data-cat="me"><img src="https://images.unsplash.com/photo-1584126421021-4d1e488e5469?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1584126421021-4d1e488e5469?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5 64w, https://images.unsplash.com/photo-1584126421021-4d1e488e5469?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Mè</span></a></li>
+      <li><a class="catdex__item" href="#be-dau" data-cat="dau"><img src="https://images.unsplash.com/photo-1749762796526-e207c2cb8db4?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4" srcset="https://images.unsplash.com/photo-1749762796526-e207c2cb8db4?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4 64w, https://images.unsplash.com/photo-1749762796526-e207c2cb8db4?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Đậu</span></a></li>
+      <li><a class="catdex__item" href="#be-bong" data-cat="bong"><img src="https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.6" srcset="https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.6 64w, https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&amp;q=70&amp;w=128&amp;h=128&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.6 128w" sizes="32px" width="64" height="64" alt="" loading="lazy" fetchpriority="low" decoding="async"><span class="catdex__name">Bông</span></a></li>
+<!-- /@catdex -->
+    </ol>
+  </nav>
+
+  <div class="topbar__end">
+    <button class="laser-toggle" type="button" aria-pressed="true" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.2" fill="currentColor"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span class="laser-toggle__text">Chấm laser: bật</span>
+    </button>
+    <button class="catsheet-btn" type="button" aria-haspopup="dialog" aria-controls="catSheet">12 bé</button>
+    <a class="btn btn--primary btn--sm topbar__cta" href="#dat-gio" data-book>Đặt giờ gặp mèo</a>
+  </div>
+</header>
+
+<main id="noi-dung">
+
+  <!-- Hiện vật số một: Bơ. Không có tiêu đề riêng, bộ sưu tập bắt đầu ngay đầu trang. -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="hero__inner sc-wrap">
+      <div class="hero__copy">
+        <h1 class="hero__title" id="heroTitle">Bơ đang ngủ. Bạn có thể ngồi cạnh, nhưng đừng đánh thức.</h1>
+        <p class="hero__lede">Quán cà phê có 12 bé mèo được nhận nuôi, trong một con hẻm ở Bình Thạnh. Trang này biết bé nào đang thức.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#dat-gio" data-book>Đặt giờ gặp mèo</a>
+          <a class="textlink" href="#bau-cua">Xem cả 12 bé</a>
+        </div>
+      </div>
+
+      <div class="scene" id="scene">
+        <div class="window">
+          <div class="shutter shutter--l" aria-hidden="true"><span></span><span></span></div>
+          <div class="shutter shutter--r" aria-hidden="true"><span></span><span></span></div>
+          <div class="window__opening">
+            <div class="window__view">
+              <img class="window__img"
+                src="https://images.unsplash.com/photo-1789153432911-324e487acc51?fm=webp&q=72&w=900"
+                srcset="https://images.unsplash.com/photo-1789153432911-324e487acc51?fm=webp&q=72&w=600 600w, https://images.unsplash.com/photo-1789153432911-324e487acc51?fm=webp&q=72&w=900 900w, https://images.unsplash.com/photo-1789153432911-324e487acc51?fm=webp&q=72&w=1200 1200w"
+                sizes="(max-width: 860px) 70vw, 34vw" width="900" height="1350" fetchpriority="high"
+                alt="Bơ, mèo cam trắng, ngủ say với đầu tựa lên bậu cửa sổ trắng">
+            </div>
+            <svg class="window__transom" viewBox="0 0 200 64" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+              <rect width="200" height="64" fill="#FBF6E4"/>
+              <g fill="none" stroke="#2F5246" stroke-linecap="round">
+                <path d="M6 62 A94 56 0 0 1 194 62" stroke-width="3"/>
+                <path d="M46 62 A54 32 0 0 1 154 62" stroke-width="2.4"/>
+                <path d="M100 62 V8 M100 62 L58 14 M100 62 L142 14 M100 62 L28 30 M100 62 L172 30 M100 62 L12 50 M100 62 L188 50" stroke-width="2"/>
+                <path d="M82 62 A18 14 0 0 1 118 62" stroke-width="2.4"/>
+                <path d="M0 62.5 H200" stroke-width="5"/>
+              </g>
+            </svg>
+          </div>
+          <div class="ledge" aria-hidden="true"></div>
+          <svg class="glass" viewBox="0 0 72 112" aria-hidden="true" focusable="false">
+            <path d="M14 58 L58 58 L55 101 Q54.5 106 49 106 L23 106 Q17.5 106 17 101 Z" fill="#7A4A2A"/>
+            <path d="M13.2 46 Q26 40 36 47 Q46 54 58.8 46 L58 58 Q46 64 36 57 Q26 50 14 58 Z" fill="#EBCFA9"/>
+            <rect x="21" y="30" width="15" height="14" rx="3.5" fill="#FFFDF8" fill-opacity=".85" stroke="#3B1E3A" stroke-width="1.6" transform="rotate(-12 28 37)"/>
+            <rect x="36" y="38" width="14" height="13" rx="3.5" fill="#FFFDF8" fill-opacity=".8" stroke="#3B1E3A" stroke-width="1.6" transform="rotate(14 43 44)"/>
+            <path d="M44 2 L50 2 L43 92 L37 92 Z" fill="#FFB38A" stroke="#3B1E3A" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M10 22 L62 22 L56 101 Q55 108 49 108 L23 108 Q17 108 16 101 Z" fill="#FFFFFF" fill-opacity=".28" stroke="#3B1E3A" stroke-width="2.6" stroke-linejoin="round"/>
+            <path d="M18 30 L22 96" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+          </svg>
+          <article class="label label--hero" aria-label="Nhãn hiện vật: Bơ">
+            <p class="label__name">Bơ.</p>
+            <p class="label__coat">Mèo ta, lông cam trắng</p>
+            <p class="label__facts">4 tuổi. Ngủ 16 tiếng. Không thích bị bế. Thích hộp giấy.</p>
+            <p class="label__wake">Giờ thức: 9:00–10:00, 15:00–17:30, 20:00–21:00</p>
+            <p class="label__status" data-status="bo">Giờ thức ở trên. Bật JavaScript để xem bé đang làm gì.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bậu cửa: đoạn ghim duy nhất của trang. Cuộn dọc, bậu trượt ngang. -->
+  <section class="sill" id="bau-cua" data-sc-act="pan" data-sc-span="4.4" aria-labelledby="sillTitle">
+    <div class="sill__stage sc-stage" data-sc-stage>
+      <div class="sill__head sc-wrap">
+        <div class="sill__heading">
+          <h2 class="sill__title" id="sillTitle">Mười hai bé trên bậu cửa</h2>
+          <p class="sill__count" id="awakeCount" aria-live="polite">Mỗi bé có giờ ngủ riêng.</p>
+          <p class="sill__hint">Vuốt ngang để xem đủ 12 bé, bấm vào bé để mở hồ sơ.</p>
+        </div>
+        <div class="dial" id="dial">
+          <div class="dial__top">
+            <label class="dial__label" for="hour">Xem lúc</label>
+            <output class="dial__time" id="hourOut" for="hour">15:00</output>
+            <button class="dial__now" id="dialNow" type="button">Về bây giờ</button>
+          </div>
+          <input class="dial__range" id="hour" type="range" min="540" max="1230" step="30" value="900" aria-valuetext="15 giờ 00">
+          <div class="dial__ticks" aria-hidden="true"><span>9:00</span><span>12:00</span><span>15:00</span><span>18:00</span><span>20:30</span></div>
+          <p class="dial__note" id="dialNote" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="sill__track">
+        <div class="sill__rail" id="rail" data-sc-pan="0.02">
+          <div class="rail-note rail-note--intro">
+            <p class="rail-note__big">Mỗi bé là một hiện vật, nhãn chỉ ghi sự thật.</p>
+            <p>Bé đang ngủ thì ảnh tối đi. Kéo núm giờ để xem ai thức lúc bạn tới. Bấm vào bé để mở hồ sơ.</p>
+          </div>
+<!-- @exhibits -->
+          <figure class="exhibit" id="be-bo" data-cat="bo" style="--tilt:-1.4deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Bơ">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1789153432911-324e487acc51?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55" srcset="https://images.unsplash.com/photo-1789153432911-324e487acc51?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55 320w, https://images.unsplash.com/photo-1789153432911-324e487acc51?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55 480w, https://images.unsplash.com/photo-1789153432911-324e487acc51?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55 640w, https://images.unsplash.com/photo-1789153432911-324e487acc51?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo cam trắng ngủ say, đầu tựa lên bậu cửa sổ trắng"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Bơ.</p>
+              <p class="label__coat">Mèo ta, lông cam trắng</p>
+              <p class="label__facts">4 tuổi. Ngủ 16 tiếng. Không thích bị bế. Thích hộp giấy.</p>
+              <p class="label__wake">Giờ thức: 9:00–10:00, 15:00–17:30, 20:00–21:00</p>
+              <p class="label__status" data-status="bo"></p>
+              <p class="label__no">Hiện vật số 1</p>
+            </figcaption>
+          </figure>
+          <figure class="exhibit" id="be-mit" data-cat="mit" style="--tilt:1.2deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Mít">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1696995664102-455684f52be0?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.27&amp;fp-y=0.55" srcset="https://images.unsplash.com/photo-1696995664102-455684f52be0?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.27&amp;fp-y=0.55 320w, https://images.unsplash.com/photo-1696995664102-455684f52be0?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.27&amp;fp-y=0.55 480w, https://images.unsplash.com/photo-1696995664102-455684f52be0?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.27&amp;fp-y=0.55 640w, https://images.unsplash.com/photo-1696995664102-455684f52be0?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.27&amp;fp-y=0.55 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo vàng mướp đeo thẻ tên nằm duỗi trên kệ gỗ, cạnh một ly cà phê giấy"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Mít.</p>
+              <p class="label__coat">Mèo ta, lông vàng mướp</p>
+              <p class="label__facts">5 tuổi. Ngủ 14 tiếng. Không thích tiếng máy xay cà phê. Thích nằm cạnh ly của khách.</p>
+              <p class="label__wake">Giờ thức: 9:00–12:00, 16:00–19:00</p>
+              <p class="label__status" data-status="mit"></p>
+              <p class="label__no">Hiện vật số 2</p>
+            </figcaption>
+          </figure>
+          <figure class="exhibit" id="be-khoi" data-cat="khoi" style="--tilt:-0.7deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Khói">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1653828950828-ff635393f11d?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.55" srcset="https://images.unsplash.com/photo-1653828950828-ff635393f11d?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.55 320w, https://images.unsplash.com/photo-1653828950828-ff635393f11d?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.55 480w, https://images.unsplash.com/photo-1653828950828-ff635393f11d?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.55 640w, https://images.unsplash.com/photo-1653828950828-ff635393f11d?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.55 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo xám ngủ trong một chiếc nhà gỗ có ô cửa vuông"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Khói.</p>
+              <p class="label__coat">Mèo lông ngắn, xám tro</p>
+              <p class="label__facts">3 tuổi. Ngủ 18 tiếng. Không thích ai gõ cửa nhà gỗ của bé. Thích chỗ càng chật càng tốt.</p>
+              <p class="label__wake">Giờ thức: 13:00–14:30, 19:00–21:00</p>
+              <p class="label__status" data-status="khoi"></p>
+              <p class="label__no">Hiện vật số 3</p>
+            </figcaption>
+          </figure>
+          <figure class="exhibit" id="be-mun" data-cat="mun" style="--tilt:1.6deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Mun">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1791024151040-487a9bf03172?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.56&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1791024151040-487a9bf03172?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.56&amp;fp-y=0.5 320w, https://images.unsplash.com/photo-1791024151040-487a9bf03172?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.56&amp;fp-y=0.5 480w, https://images.unsplash.com/photo-1791024151040-487a9bf03172?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.56&amp;fp-y=0.5 640w, https://images.unsplash.com/photo-1791024151040-487a9bf03172?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.56&amp;fp-y=0.5 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo đen mắt vàng tròn xoe ló đầu qua một gờ gỗ"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Mun.</p>
+              <p class="label__coat">Mèo đen, mắt vàng</p>
+              <p class="label__facts">4 tuổi. Ngủ 13 tiếng. Không thích đèn flash. Thích ngồi trên cao nhìn xuống khách.</p>
+              <p class="label__wake">Giờ thức: 9:30–13:00, 17:00–21:00</p>
+              <p class="label__status" data-status="mun"></p>
+              <p class="label__no">Hiện vật số 4</p>
+            </figcaption>
+          </figure>
+          <figure class="exhibit" id="be-sua" data-cat="sua" style="--tilt:-1.1deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Sữa">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1766187521162-d5860ff53a71?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.72&amp;fp-y=0.55" srcset="https://images.unsplash.com/photo-1766187521162-d5860ff53a71?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.72&amp;fp-y=0.55 320w, https://images.unsplash.com/photo-1766187521162-d5860ff53a71?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.72&amp;fp-y=0.55 480w, https://images.unsplash.com/photo-1766187521162-d5860ff53a71?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.72&amp;fp-y=0.55 640w, https://images.unsplash.com/photo-1766187521162-d5860ff53a71?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.72&amp;fp-y=0.55 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo trắng ngồi trên bậu cửa sổ khung gỗ, nhìn ra ngoài"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Sữa.</p>
+              <p class="label__coat">Mèo trắng, mắt hổ phách</p>
+              <p class="label__facts">2 tuổi. Ngủ 15 tiếng. Không thích xe máy rồ ga. Thích ngồi bậu cửa đếm chim.</p>
+              <p class="label__wake">Giờ thức: 9:00–11:30, 14:00–16:00</p>
+              <p class="label__status" data-status="sua"></p>
+              <p class="label__no">Hiện vật số 5</p>
+            </figcaption>
+          </figure>
+          <figure class="exhibit" id="be-tieu" data-cat="tieu" style="--tilt:0.8deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Tiêu">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1739553622517-0c6ae935b091?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.3&amp;fp-y=0.62" srcset="https://images.unsplash.com/photo-1739553622517-0c6ae935b091?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.3&amp;fp-y=0.62 320w, https://images.unsplash.com/photo-1739553622517-0c6ae935b091?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.3&amp;fp-y=0.62 480w, https://images.unsplash.com/photo-1739553622517-0c6ae935b091?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.3&amp;fp-y=0.62 640w, https://images.unsplash.com/photo-1739553622517-0c6ae935b091?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.3&amp;fp-y=0.62 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo mướp xám cuộn tròn ngủ trên bậu cửa có song sắt hoa"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Tiêu.</p>
+              <p class="label__coat">Mèo mướp xám</p>
+              <p class="label__facts">7 tuổi. Ngủ 17 tiếng. Không thích bị vuốt ngược lông. Thích vệt nắng lúc hai giờ chiều.</p>
+              <p class="label__wake">Giờ thức: 11:00–13:00, 18:00–20:00</p>
+              <p class="label__status" data-status="tieu"></p>
+              <p class="label__no">Hiện vật số 6</p>
+            </figcaption>
+          </figure>
+          <figure class="exhibit" id="be-che" data-cat="che" style="--tilt:-1.6deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Chè">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1698208842175-816639ec9ca3?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.66&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1698208842175-816639ec9ca3?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.66&amp;fp-y=0.5 320w, https://images.unsplash.com/photo-1698208842175-816639ec9ca3?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.66&amp;fp-y=0.5 480w, https://images.unsplash.com/photo-1698208842175-816639ec9ca3?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.66&amp;fp-y=0.5 640w, https://images.unsplash.com/photo-1698208842175-816639ec9ca3?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.66&amp;fp-y=0.5 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo tam thể nằm trên mặt bàn trắng, nhìn sang bên"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Chè.</p>
+              <p class="label__coat">Mèo tam thể</p>
+              <p class="label__facts">3 tuổi. Ngủ 14 tiếng. Không thích bàn tay lạ chạm vào bụng. Thích mặt bàn trắng mát.</p>
+              <p class="label__wake">Giờ thức: 10:00–12:30, 16:30–19:30</p>
+              <p class="label__status" data-status="che"></p>
+              <p class="label__no">Hiện vật số 7</p>
+            </figcaption>
+          </figure>
+          <figure class="exhibit" id="be-bacxiu" data-cat="bacxiu" style="--tilt:1deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Bạc Xỉu">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1568309386325-ef86f13ac533?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.34&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1568309386325-ef86f13ac533?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.34&amp;fp-y=0.5 320w, https://images.unsplash.com/photo-1568309386325-ef86f13ac533?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.34&amp;fp-y=0.5 480w, https://images.unsplash.com/photo-1568309386325-ef86f13ac533?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.34&amp;fp-y=0.5 640w, https://images.unsplash.com/photo-1568309386325-ef86f13ac533?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.34&amp;fp-y=0.5 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo Xiêm mắt xanh nằm duỗi trên bàn gỗ trắng"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Bạc Xỉu.</p>
+              <p class="label__coat">Mèo Xiêm, mắt xanh</p>
+              <p class="label__facts">2 tuổi. Ngủ 13 tiếng. Không thích bị lơ. Thích “nói chuyện” với khách.</p>
+              <p class="label__wake">Giờ thức: 9:00–10:30, 13:30–17:00, 19:30–21:00</p>
+              <p class="label__status" data-status="bacxiu"></p>
+              <p class="label__no">Hiện vật số 8</p>
+            </figcaption>
+          </figure>
+          <figure class="exhibit" id="be-muop" data-cat="muop" style="--tilt:-0.6deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Mướp">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1762534883024-981d0cc58643?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.52" srcset="https://images.unsplash.com/photo-1762534883024-981d0cc58643?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.52 320w, https://images.unsplash.com/photo-1762534883024-981d0cc58643?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.52 480w, https://images.unsplash.com/photo-1762534883024-981d0cc58643?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.52 640w, https://images.unsplash.com/photo-1762534883024-981d0cc58643?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.52 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo mướp ngực trắng ngồi trên ghế sắt, phía trước là ly latte"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Mướp.</p>
+              <p class="label__coat">Mèo mướp, ngực trắng</p>
+              <p class="label__facts">5 tuổi. Ngủ 15 tiếng. Không thích ai ngồi vào ghế của bé. Thích mùi sữa trong ly latte.</p>
+              <p class="label__wake">Giờ thức: 12:00–15:00, 18:30–21:00</p>
+              <p class="label__status" data-status="muop"></p>
+              <p class="label__no">Hiện vật số 9</p>
+            </figcaption>
+          </figure>
+          <figure class="exhibit" id="be-me" data-cat="me" style="--tilt:1.4deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Mè">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1584126421021-4d1e488e5469?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5" srcset="https://images.unsplash.com/photo-1584126421021-4d1e488e5469?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5 320w, https://images.unsplash.com/photo-1584126421021-4d1e488e5469?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5 480w, https://images.unsplash.com/photo-1584126421021-4d1e488e5469?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5 640w, https://images.unsplash.com/photo-1584126421021-4d1e488e5469?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo đen ngực trắng ngồi ngược sáng bên cửa sổ"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Mè.</p>
+              <p class="label__coat">Mèo đen, ngực trắng</p>
+              <p class="label__facts">4 tuổi. Ngủ 16 tiếng. Không thích cửa đóng. Thích nhìn ra đường qua cửa kính.</p>
+              <p class="label__wake">Giờ thức: 14:00–17:00, 20:00–21:00</p>
+              <p class="label__status" data-status="me"></p>
+              <p class="label__no">Hiện vật số 10</p>
+            </figcaption>
+          </figure>
+          <figure class="exhibit" id="be-dau" data-cat="dau" style="--tilt:-1.2deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Đậu">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1749762796526-e207c2cb8db4?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4" srcset="https://images.unsplash.com/photo-1749762796526-e207c2cb8db4?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4 320w, https://images.unsplash.com/photo-1749762796526-e207c2cb8db4?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4 480w, https://images.unsplash.com/photo-1749762796526-e207c2cb8db4?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4 640w, https://images.unsplash.com/photo-1749762796526-e207c2cb8db4?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo đồi mồi nằm phơi nắng, nhìn thẳng vào ống kính"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Đậu.</p>
+              <p class="label__coat">Mèo đồi mồi</p>
+              <p class="label__facts">6 tuổi. Ngủ 16 tiếng. Không thích bị nhìn chằm chằm (bé sẽ nhìn lại). Thích gối của khách.</p>
+              <p class="label__wake">Giờ thức: 9:00–10:00, 15:30–18:00</p>
+              <p class="label__status" data-status="dau"></p>
+              <p class="label__no">Hiện vật số 11</p>
+            </figcaption>
+          </figure>
+          <figure class="exhibit" id="be-bong" data-cat="bong" style="--tilt:0.7deg">
+            <button class="exhibit__open" type="button" aria-haspopup="dialog" aria-label="Mở hồ sơ của Bông">
+              <span class="frame"><img class="frame__img" src="https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.6" srcset="https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&amp;q=70&amp;w=320&amp;h=400&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.6 320w, https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&amp;q=70&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.6 480w, https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&amp;q=70&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.6 640w, https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&amp;q=70&amp;w=860&amp;h=1075&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.6 860w" sizes="(max-width: 860px) 68vw, (max-width: 1280px) 23vw, 300px" width="480" height="600" loading="lazy" decoding="async" alt="Mèo lông dài ngồi trong nắng bên cửa sổ, nhìn ra ngoài"></span>
+            </button>
+            <figcaption class="label">
+              <p class="label__name">Bông.</p>
+              <p class="label__coat">Mèo lông dài, mướp trắng</p>
+              <p class="label__facts">3 tuổi. Ngủ 14 tiếng. Không thích máy sấy tóc. Thích được chải lông (khi bé xin).</p>
+              <p class="label__wake">Giờ thức: 10:00–13:30, 17:30–20:00</p>
+              <p class="label__status" data-status="bong"></p>
+              <p class="label__no">Hiện vật số 12</p>
+            </figcaption>
+          </figure>
+<!-- /@exhibits -->
+          <div class="rail-note rail-note--outro">
+            <p class="rail-note__big">Bé nào làm bạn muốn ngồi cạnh?</p>
+            <p>Chọn giờ bé thức, rồi giữ một ghế. Mỗi khung chỉ nhận 12 khách.</p>
+            <a class="btn btn--primary" href="#dat-gio" data-book data-outro-book>Đặt giờ gặp mèo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nội quy: tem vẽ tay -->
+  <section class="rules" id="noi-quy" aria-labelledby="rulesTitle">
+    <div class="sc-wrap rules__grid">
+      <div class="rules__intro">
+        <h2 class="rules__title" id="rulesTitle">Nội quy, do mèo soạn</h2>
+        <p class="rules__lede">Sáu điều, mỗi bé đề xuất một điều. Cả nhà đã bỏ phiếu, Khói ngủ quên nên không bỏ.</p>
+        <figure class="print print--hand">
+          <img src="https://images.unsplash.com/photo-1545529468-42764ef8c85f?auto=format&q=70&w=900&h=675&fit=crop&crop=focalpoint&fp-x=0.62&fp-y=0.45"
+               srcset="https://images.unsplash.com/photo-1545529468-42764ef8c85f?auto=format&q=70&w=600&h=450&fit=crop&crop=focalpoint&fp-x=0.62&fp-y=0.45 600w, https://images.unsplash.com/photo-1545529468-42764ef8c85f?auto=format&q=70&w=900&h=675&fit=crop&crop=focalpoint&fp-x=0.62&fp-y=0.45 900w"
+               sizes="(max-width: 860px) 88vw, 40vw" width="900" height="675" loading="lazy" decoding="async"
+               alt="Một ngón tay đưa ra, chú mèo đen trên cây cào móng thò chân xuống chạm">
+          <figcaption class="label label--inline">
+            <span class="label__name">Cách chào.</span>
+            Đưa một ngón tay, đứng yên, để bé tự tới ngửi. Bé chạm lại nghĩa là đồng ý làm quen.
+          </figcaption>
+        </figure>
+      </div>
+
+      <ul class="stamps" data-sc-stagger="70" data-sc-in>
+        <li class="stamp stamp--mint" data-sc-tilt="5">
+          <div class="stamp__body">
+            <svg class="stamp__art" viewBox="0 0 120 96" aria-hidden="true" focusable="false">
+              <path d="M26 16 H62 Q74 16 74 28 V34" fill="none" stroke="#3B1E3A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="40" y="6" width="14" height="8" rx="3" fill="#8CC4A6" stroke="#3B1E3A" stroke-width="2.6"/>
+              <path d="M74 40 V50 M68 44 V52 M80 44 V52" stroke="#7FB8D8" stroke-width="3.4" stroke-linecap="round"/>
+              <path d="M50 88 V72 Q50 58 62 58 H70 Q78 58 78 66 V74" fill="#FFB38A" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M98 88 V72 Q98 58 86 58 H78 Q70 58 70 66 V74" fill="#FFF0B3" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <circle cx="60" cy="52" r="3.4" fill="#FFFDF8" stroke="#3B1E3A" stroke-width="2"/>
+              <circle cx="90" cy="50" r="2.6" fill="#FFFDF8" stroke="#3B1E3A" stroke-width="2"/>
+              <circle cx="84" cy="44" r="2" fill="#FFFDF8" stroke="#3B1E3A" stroke-width="1.8"/>
+            </svg>
+            <p class="stamp__rule">Rửa tay trước khi vào.</p>
+            <p class="stamp__why">Bồn rửa ngay cạnh cửa. Mèo ngửi ra mùi chó nhà bạn từ xa.</p>
+            <p class="stamp__sign">Mun đề xuất</p>
+          </div>
+        </li>
+        <li class="stamp stamp--butter" data-sc-tilt="5">
+          <div class="stamp__body">
+            <svg class="stamp__art" viewBox="0 0 120 96" aria-hidden="true" focusable="false">
+              <path d="M96 20 a14 14 0 1 1 -12 -10 a10 10 0 1 0 12 10 Z" fill="#FFF0B3" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M22 78 Q16 52 40 44 Q66 36 86 52 Q98 62 92 76 Q88 86 70 86 H34 Q24 86 22 78 Z" fill="#FFB38A" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M30 60 L26 44 L38 52 M48 50 L52 38 L58 50" fill="#FFB38A" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M34 64 q4 3 8 0 M48 62 q4 3 8 0" fill="none" stroke="#3B1E3A" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M88 76 Q104 74 100 60 Q97 52 90 56" fill="none" stroke="#3B1E3A" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <p class="stamp__rule">Bé ngủ thì để bé ngủ.</p>
+            <p class="stamp__why">Ngồi cạnh thì được. Gọi tên, chạm vào, dí điện thoại sát mặt thì không.</p>
+            <p class="stamp__sign">Bơ đề xuất</p>
+          </div>
+        </li>
+        <li class="stamp stamp--apricot" data-sc-tilt="5">
+          <div class="stamp__body">
+            <svg class="stamp__art" viewBox="0 0 120 96" aria-hidden="true" focusable="false">
+              <path d="M14 70 Q14 60 26 60 H96 Q106 60 106 70 V80 Q106 88 96 88 H24 Q14 88 14 80 Z" fill="#8CC4A6" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M38 62 Q34 40 54 36 Q74 32 82 46 Q88 58 80 62 Z" fill="#FFF0B3" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <circle cx="78" cy="34" r="13" fill="#FFF0B3" stroke="#3B1E3A" stroke-width="3"/>
+              <path d="M68 26 L68 14 L76 22 M82 22 L90 15 L89 27" fill="#FFF0B3" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M72 35 q2.5 2 5 0 M81 35 q2.5 2 5 0" fill="none" stroke="#3B1E3A" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M40 60 Q26 58 28 46" fill="none" stroke="#3B1E3A" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <p class="stamp__rule">Không bế.</p>
+            <p class="stamp__why">Bé muốn lên đùi thì bé tự lên. Thường là đúng lúc bạn định về.</p>
+            <p class="stamp__sign">Đậu đề xuất</p>
+          </div>
+        </li>
+        <li class="stamp stamp--butter" data-sc-tilt="5">
+          <div class="stamp__body">
+            <svg class="stamp__art" viewBox="0 0 120 96" aria-hidden="true" focusable="false">
+              <path d="M38 70 L60 26 L84 70 Z" fill="#FFFDF8" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M44 58 H78 M50 46 H72" stroke="#FFB38A" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="60" cy="24" r="5" fill="#E5534B" stroke="#3B1E3A" stroke-width="2.4"/>
+              <circle cx="60" cy="50" r="38" fill="none" stroke="#E5534B" stroke-width="6"/>
+              <path d="M33 23 L87 77" stroke="#E5534B" stroke-width="6" stroke-linecap="round"/>
+            </svg>
+            <p class="stamp__rule">Không cho ăn đồ của người.</p>
+            <p class="stamp__why">Bánh, sữa, kem đều không. Quầy có bán snack cho mèo, 15.000đ một gói.</p>
+            <p class="stamp__sign">Chè đề xuất</p>
+          </div>
+        </li>
+        <li class="stamp stamp--mint" data-sc-tilt="5">
+          <div class="stamp__body">
+            <svg class="stamp__art" viewBox="0 0 120 96" aria-hidden="true" focusable="false">
+              <path d="M22 34 Q22 28 28 28 H44 L50 20 H70 L76 28 H92 Q98 28 98 34 V74 Q98 80 92 80 H28 Q22 80 22 74 Z" fill="#FFFDF8" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <circle cx="60" cy="54" r="16" fill="#8CC4A6" stroke="#3B1E3A" stroke-width="3"/>
+              <circle cx="60" cy="54" r="7" fill="#3B1E3A"/>
+              <path d="M86 12 L78 26 H86 L80 40" fill="none" stroke="#E5534B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M70 8 L100 44" stroke="#3B1E3A" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+            <p class="stamp__rule">Tắt đèn flash.</p>
+            <p class="stamp__why">Chụp bao nhiêu cũng được. Mắt mèo nhạy sáng gấp mấy lần mắt người.</p>
+            <p class="stamp__sign">Mè đề xuất</p>
+          </div>
+        </li>
+        <li class="stamp stamp--apricot" data-sc-tilt="5">
+          <div class="stamp__body">
+            <svg class="stamp__art" viewBox="0 0 120 96" aria-hidden="true" focusable="false">
+              <path d="M58 52 Q66 60 74 62" fill="none" stroke="#3B1E3A" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="44" cy="22" r="11" fill="#FFF0B3" stroke="#3B1E3A" stroke-width="3"/>
+              <path d="M30 88 V50 Q30 36 44 36 Q58 36 58 50 V88 Z" fill="#FFB38A" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M40 22 h0.1 M48 22 h0.1" stroke="#3B1E3A" stroke-width="3.4" stroke-linecap="round"/>
+              <path d="M41 27 q3 2.4 6 0" fill="none" stroke="#3B1E3A" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="82" cy="46" r="8.5" fill="#FFF0B3" stroke="#3B1E3A" stroke-width="3"/>
+              <path d="M72 88 V66 Q72 56 82 56 Q92 56 92 66 V88 Z" fill="#8CC4A6" stroke="#3B1E3A" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M79 46 h0.1 M85 46 h0.1" stroke="#3B1E3A" stroke-width="3" stroke-linecap="round"/>
+              <path d="M74 38 L76 31 L80 37 M84 37 L88 31 L90 38" fill="#FFF0B3" stroke="#3B1E3A" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="M14 88 H106" stroke="#3B1E3A" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <p class="stamp__rule">Trẻ dưới 8 tuổi đi cùng người lớn.</p>
+            <p class="stamp__why">Và người lớn cũng nhẹ tay như trẻ con nhé.</p>
+            <p class="stamp__sign">Bạc Xỉu đề xuất</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Đặt giờ: công cụ thật, không hiệu ứng cuộn -->
+  <section class="booking" id="dat-gio" aria-labelledby="bookTitle">
+    <div class="sc-wrap booking__grid">
+      <div class="booking__aside">
+        <h2 class="booking__title" id="bookTitle">Đặt giờ gặp mèo</h2>
+        <p class="booking__lede">Mỗi khung giờ nhận tối đa 12 khách, để mèo không bị đông. Giá đã gồm một đồ uống và 10.000đ cho quỹ triệt sản mèo hoang.</p>
+        <dl class="prices">
+          <div><dt>60 phút</dt><dd>89.000đ</dd></div>
+          <div><dt>90 phút</dt><dd>119.000đ</dd></div>
+        </dl>
+        <figure class="print print--room">
+          <img src="https://images.unsplash.com/photo-1759597680429-3a47c56cbf19?auto=format&q=70&w=900&h=700&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.55"
+               srcset="https://images.unsplash.com/photo-1759597680429-3a47c56cbf19?auto=format&q=70&w=600&h=467&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.55 600w, https://images.unsplash.com/photo-1759597680429-3a47c56cbf19?auto=format&q=70&w=900&h=700&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.55 900w"
+               sizes="(max-width: 860px) 88vw, 36vw" width="900" height="700" loading="lazy" decoding="async"
+               alt="Một góc phòng có mèo nằm trên đệm hồng, cây leo cho mèo và cửa kính">
+          <figcaption class="label label--inline">
+            <span class="label__name">Phòng khách tầng trệt.</span>
+            Mười hai ghế, ba cây cào móng, một cái đệm hồng lúc nào cũng có bé nằm.
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="booking__main">
+        <form class="ticket" id="bookForm" method="post" action="#dat-gio" novalidate>
+          <noscript><p class="ticket__noscript">Cần bật JavaScript để chọn khung giờ. Bạn cũng có thể gọi 0900 12 12 12 để giữ chỗ.</p></noscript>
+
+          <fieldset class="field-group">
+            <legend class="field-group__legend">Ngày</legend>
+            <div class="chips chips--dates" id="dateChips"></div>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend class="field-group__legend">Thời lượng</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="duration" value="60" checked><span>60 phút<small>89.000đ</small></span></label>
+              <label class="chip"><input type="radio" name="duration" value="90"><span>90 phút<small>119.000đ</small></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <legend class="field-group__legend">Muốn gặp bé nào? <span class="optional">Không bắt buộc</span></legend>
+            <div class="catpick" id="catPick">
+<!-- @catpick -->
+              <label class="catchip"><input type="checkbox" name="cats" value="bo"><span><img src="https://images.unsplash.com/photo-1789153432911-324e487acc51?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55" width="32" height="32" alt="" loading="lazy" decoding="async">Bơ</span></label>
+              <label class="catchip"><input type="checkbox" name="cats" value="mit"><span><img src="https://images.unsplash.com/photo-1696995664102-455684f52be0?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.27&amp;fp-y=0.55" width="32" height="32" alt="" loading="lazy" decoding="async">Mít</span></label>
+              <label class="catchip"><input type="checkbox" name="cats" value="khoi"><span><img src="https://images.unsplash.com/photo-1653828950828-ff635393f11d?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.55" width="32" height="32" alt="" loading="lazy" decoding="async">Khói</span></label>
+              <label class="catchip"><input type="checkbox" name="cats" value="mun"><span><img src="https://images.unsplash.com/photo-1791024151040-487a9bf03172?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.56&amp;fp-y=0.5" width="32" height="32" alt="" loading="lazy" decoding="async">Mun</span></label>
+              <label class="catchip"><input type="checkbox" name="cats" value="sua"><span><img src="https://images.unsplash.com/photo-1766187521162-d5860ff53a71?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.72&amp;fp-y=0.55" width="32" height="32" alt="" loading="lazy" decoding="async">Sữa</span></label>
+              <label class="catchip"><input type="checkbox" name="cats" value="tieu"><span><img src="https://images.unsplash.com/photo-1739553622517-0c6ae935b091?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.3&amp;fp-y=0.62" width="32" height="32" alt="" loading="lazy" decoding="async">Tiêu</span></label>
+              <label class="catchip"><input type="checkbox" name="cats" value="che"><span><img src="https://images.unsplash.com/photo-1698208842175-816639ec9ca3?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.66&amp;fp-y=0.5" width="32" height="32" alt="" loading="lazy" decoding="async">Chè</span></label>
+              <label class="catchip"><input type="checkbox" name="cats" value="bacxiu"><span><img src="https://images.unsplash.com/photo-1568309386325-ef86f13ac533?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.34&amp;fp-y=0.5" width="32" height="32" alt="" loading="lazy" decoding="async">Bạc Xỉu</span></label>
+              <label class="catchip"><input type="checkbox" name="cats" value="muop"><span><img src="https://images.unsplash.com/photo-1762534883024-981d0cc58643?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.52" width="32" height="32" alt="" loading="lazy" decoding="async">Mướp</span></label>
+              <label class="catchip"><input type="checkbox" name="cats" value="me"><span><img src="https://images.unsplash.com/photo-1584126421021-4d1e488e5469?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5" width="32" height="32" alt="" loading="lazy" decoding="async">Mè</span></label>
+              <label class="catchip"><input type="checkbox" name="cats" value="dau"><span><img src="https://images.unsplash.com/photo-1749762796526-e207c2cb8db4?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4" width="32" height="32" alt="" loading="lazy" decoding="async">Đậu</span></label>
+              <label class="catchip"><input type="checkbox" name="cats" value="bong"><span><img src="https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&amp;q=70&amp;w=64&amp;h=64&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.6" width="32" height="32" alt="" loading="lazy" decoding="async">Bông</span></label>
+<!-- /@catpick -->
+            </div>
+          </fieldset>
+
+          <fieldset class="field-group" aria-describedby="slotNote">
+            <legend class="field-group__legend">Khung giờ bắt đầu</legend>
+            <p class="field-group__hint" id="slotHint">Khung có chấm xanh là lúc các bé bạn chọn đang thức.</p>
+            <div class="slots" id="slots"></div>
+            <p class="field__err" id="slotErr"></p>
+            <p class="slot-note" id="slotNote" aria-live="polite"></p>
+          </fieldset>
+
+          <div class="field-row">
+            <div class="field field--guests">
+              <span class="field__label" id="guestsLabel">Số khách</span>
+              <div class="stepper" role="group" aria-labelledby="guestsLabel">
+                <button type="button" class="stepper__btn" id="guestsMinus" aria-label="Bớt một khách">&minus;</button>
+                <output class="stepper__val" id="guestsOut" aria-live="polite">1</output>
+                <button type="button" class="stepper__btn" id="guestsPlus" aria-label="Thêm một khách">+</button>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field__label" for="bName">Tên của bạn</label>
+              <input class="field__input" id="bName" name="name" type="text" autocomplete="name" aria-describedby="bNameErr" required>
+              <p class="field__err" id="bNameErr"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="bPhone">Số điện thoại</label>
+              <input class="field__input" id="bPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx" aria-describedby="bPhoneErr" required>
+              <p class="field__err" id="bPhoneErr"></p>
+            </div>
+          </div>
+
+          <div class="confirm-rules">
+            <p class="confirm-rules__title">Trước khi xác nhận, nhắc lại nội quy:</p>
+            <ul class="confirm-rules__list">
+              <li>Rửa tay trước khi vào.</li>
+              <li>Bé ngủ thì để bé ngủ.</li>
+              <li>Không bế, không cho ăn đồ của người.</li>
+              <li>Tắt đèn flash. Trẻ dưới 8 tuổi đi cùng người lớn.</li>
+            </ul>
+            <label class="check"><input type="checkbox" id="bAgree" name="agree" aria-describedby="bAgreeErr" required><span>Mình đã đọc nội quy và sẽ không đánh thức bé nào.</span></label>
+            <p class="field__err" id="bAgreeErr"></p>
+          </div>
+
+          <div class="ticket__foot">
+            <p class="ticket__total" id="bookTotal" aria-live="polite">1 khách, 60 phút: 89.000đ, trả tại quán.</p>
+            <button class="btn btn--primary btn--lg" type="submit" id="bookSubmit">Đặt giờ gặp mèo</button>
+          </div>
+          <p class="ticket__fine">Bản demo cho portfolio: phiếu chỉ lưu trên máy của bạn, chưa gửi tới quán thật.</p>
+        </form>
+
+        <div class="ticket ticket--done" id="bookDone" tabindex="-1" hidden>
+          <svg class="ticket__stamp" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><ellipse cx="20" cy="26" rx="9" ry="7.5"/><ellipse cx="9.5" cy="16" rx="3.6" ry="4.6" transform="rotate(-20 9.5 16)"/><ellipse cx="16" cy="9.5" rx="3.6" ry="4.8" transform="rotate(-6 16 9.5)"/><ellipse cx="24" cy="9.5" rx="3.6" ry="4.8" transform="rotate(6 24 9.5)"/><ellipse cx="30.5" cy="16" rx="3.6" ry="4.6" transform="rotate(20 30.5 16)"/></svg>
+          <h3 class="ticket__done-title">Đã giữ chỗ.</h3>
+          <dl class="ticket__lines" id="doneLines"></dl>
+          <p class="ticket__fine">Bản demo: phiếu đã lưu trên máy này, quán thật chưa nhận được.</p>
+          <button class="btn btn--ghost" type="button" id="bookAgain">Đặt thêm một khung</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nhận nuôi và bảo trợ -->
+  <section class="story" id="nhan-nuoi" aria-labelledby="storyTitle">
+    <div class="sc-wrap story__grid">
+      <figure class="story__photo">
+        <div class="story__reveal">
+          <img src="https://images.unsplash.com/photo-1740102411482-fd2dac386b24?auto=format&q=70&w=900&h=1200&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.6"
+               srcset="https://images.unsplash.com/photo-1740102411482-fd2dac386b24?auto=format&q=70&w=600&h=800&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.6 600w, https://images.unsplash.com/photo-1740102411482-fd2dac386b24?auto=format&q=70&w=900&h=1200&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.6 900w"
+               sizes="(max-width: 860px) 88vw, 38vw" width="900" height="1200" loading="lazy" decoding="async"
+               alt="Một con hẻm hẹp ở Sài Gòn, cuối hẻm có một chú mèo nhỏ ngồi trên vỉa hè">
+          <div class="story__cover" aria-hidden="true"></div>
+        </div>
+        <figcaption class="label label--inline label--pinned">
+          <span class="label__name">Hẻm 46.</span>
+          Cuối hẻm là chỗ Mít từng ngủ, dưới gầm xe bánh mì.
+        </figcaption>
+      </figure>
+
+      <div class="story__text">
+        <h2 class="story__title" id="storyTitle">Mười hai bé, một con hẻm</h2>
+        <p>Năm 2019, chị Mai gỡ Tiêu ra khỏi song sắt cửa sổ trong một sáng mưa. Rồi tới Mít dưới gầm xe bánh mì, Bơ trong thùng giấy trước tiệm tạp hoá. Tới bé thứ mười hai, căn nhà không còn chỗ cho người, nên chị mở cửa cho người vào ngồi cùng.</p>
+        <p>10.000đ trong mỗi vé đi vào quỹ triệt sản mèo hoang quanh Bình Thạnh. Sổ quỹ ghi bằng phấn trên tấm bảng cạnh quầy, ai cũng đọc được.</p>
+
+        <div class="paths">
+          <article class="path path--adopt">
+            <h3 class="path__title">Nhận nuôi</h3>
+            <p>Mười hai bé ở quán đã có nhà, là ở đây. Nhưng lúc nào cũng có vài bé đang tạm trú, chờ một nhà.</p>
+            <ul class="path__faces" aria-label="Các bé đang chờ nhà">
+<!-- @fosterfaces -->
+              <li><img src="https://images.unsplash.com/photo-1719560629227-fb851297fa3a?auto=format&amp;q=70&amp;w=120&amp;h=120&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.72" width="60" height="60" alt="Hẻm" loading="lazy" decoding="async"><span>Hẻm</span></li>
+              <li><img src="https://images.unsplash.com/photo-1718521691281-6204bb2106e4?auto=format&amp;q=70&amp;w=120&amp;h=120&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.42&amp;fp-y=0.55" width="60" height="60" alt="Lạc" loading="lazy" decoding="async"><span>Lạc</span></li>
+              <li><img src="https://images.unsplash.com/photo-1576446002066-a3739b376eef?auto=format&amp;q=70&amp;w=120&amp;h=120&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.48&amp;fp-y=0.6" width="60" height="60" alt="Cốm" loading="lazy" decoding="async"><span>Cốm</span></li>
+              <li><img src="https://images.unsplash.com/photo-1780062611008-5c9e5029293b?auto=format&amp;q=70&amp;w=120&amp;h=120&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.6" width="60" height="60" alt="Nếp" loading="lazy" decoding="async"><span>Nếp</span></li>
+<!-- /@fosterfaces -->
+            </ul>
+            <p class="path__fact">Bé nào về nhà mới cũng đã tiêm phòng, triệt sản và có sổ khám. Chị Mai ghé thăm một lần sau hai tuần.</p>
+            <a class="btn btn--ghost" href="nhan-nuoi.html">Xem các bé chờ nhà</a>
+          </article>
+          <article class="path path--sponsor">
+            <img class="path__img" src="https://images.unsplash.com/photo-1655629831927-aab93514acc6?auto=format&q=70&w=640&h=480&fit=crop&crop=focalpoint&fp-x=0.35&fp-y=0.55"
+                 srcset="https://images.unsplash.com/photo-1655629831927-aab93514acc6?auto=format&q=70&w=420&h=315&fit=crop&crop=focalpoint&fp-x=0.35&fp-y=0.55 420w, https://images.unsplash.com/photo-1655629831927-aab93514acc6?auto=format&q=70&w=640&h=480&fit=crop&crop=focalpoint&fp-x=0.35&fp-y=0.55 640w"
+                 sizes="(max-width: 860px) 88vw, 22vw" width="640" height="480" loading="lazy" decoding="async"
+                 alt="Bàn tay cho một bé mèo trắng lông dài ăn">
+            <h3 class="path__title">Bảo trợ</h3>
+            <p>150.000đ một tháng là đủ hạt và cát cho một bé. Mỗi tháng bạn nhận một tấm thiệp có dấu chân của bé.</p>
+            <a class="btn btn--ghost" href="nhan-nuoi.html#bao-tro">Bảo trợ một bé</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nhãn cuối: hiện vật số 13 -->
+  <section class="finale" id="dia-chi" aria-labelledby="finaleTitle">
+    <div class="sc-wrap finale__grid">
+      <div class="finale__object" aria-hidden="true">
+        <div class="frame frame--empty"><span>Chỗ này để dành</span></div>
+        <div class="ledge ledge--short"></div>
+      </div>
+      <article class="label label--final">
+        <h2 class="label__name" id="finaleTitle">Bạn.</h2>
+        <p class="label__coat">Người, thuộc giống loài thích mèo</p>
+        <p class="label__facts">Tuổi: tuỳ. Ngủ: ít hơn mèo. Không thích: bị đánh thức. Thích: mèo.</p>
+        <dl class="label__meta">
+          <div><dt>Trưng bày tại</dt><dd>Hẻm 46 Nơ Trang Long, phường Bình Thạnh, TP. Hồ Chí Minh (địa chỉ hư cấu)</dd></div>
+          <div><dt>Giờ mở cửa</dt><dd>9:00–21:00, nghỉ thứ Hai cho mèo ngủ bù</dd></div>
+          <div><dt>Liên hệ</dt><dd>0900 12 12 12 (số minh hoạ), Zalo cùng số</dd></div>
+        </dl>
+        <p class="label__status label__status--final">Hiện vật số 13. Chưa tới.</p>
+        <div class="label__actions">
+          <a class="btn btn--primary" href="#dat-gio" data-book>Đặt giờ gặp mèo</a>
+          <a class="textlink" href="https://www.google.com/maps/search/?api=1&query=N%C6%A1%20Trang%20Long%2C%20B%C3%ACnh%20Th%E1%BA%A1nh" target="_blank" rel="noopener">Chỉ đường</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="credits">
+  <div class="sc-wrap credits__inner">
+    <p class="credits__fiction">Nhà Mười Hai Ria là quán hư cấu, làm cho portfolio. Tên mèo, địa chỉ, giá và số điện thoại đều là minh hoạ. Ảnh mèo của nhiều nhiếp ảnh gia khác nhau trên Unsplash (Unsplash License); khi làm thật sẽ thay bằng ảnh chụp mèo của quán.</p>
+    <details class="credits__list">
+      <summary>Ảnh và tác giả</summary>
+      <ul>
+<!-- @credits -->
+        <li><span class="credits__use">Bơ</span> <a href="https://unsplash.com/photos/BqalGtvNpTw" target="_blank" rel="noopener">Mèo cam trắng ngủ say, đầu tựa lên bậu cửa sổ trắng</a>, ảnh của Mikhail Volkov</li>
+        <li><span class="credits__use">Mít</span> <a href="https://unsplash.com/photos/QHoIV7DMLkk" target="_blank" rel="noopener">Mèo vàng mướp đeo thẻ tên nằm duỗi trên kệ gỗ, cạnh một ly cà phê giấy</a>, ảnh của Brendan Sapp</li>
+        <li><span class="credits__use">Khói</span> <a href="https://unsplash.com/photos/4tjAuM2OPLk" target="_blank" rel="noopener">Mèo xám ngủ trong một chiếc nhà gỗ có ô cửa vuông</a>, ảnh của Oscar Fickel</li>
+        <li><span class="credits__use">Mun</span> <a href="https://unsplash.com/photos/Dvn1aZmwMdg" target="_blank" rel="noopener">Mèo đen mắt vàng tròn xoe ló đầu qua một gờ gỗ</a>, ảnh của Matthias</li>
+        <li><span class="credits__use">Sữa</span> <a href="https://unsplash.com/photos/fqUDMKk8D58" target="_blank" rel="noopener">Mèo trắng ngồi trên bậu cửa sổ khung gỗ, nhìn ra ngoài</a>, ảnh của Stacy</li>
+        <li><span class="credits__use">Tiêu</span> <a href="https://unsplash.com/photos/1trtlwd937w" target="_blank" rel="noopener">Mèo mướp xám cuộn tròn ngủ trên bậu cửa có song sắt hoa</a>, ảnh của L</li>
+        <li><span class="credits__use">Chè</span> <a href="https://unsplash.com/photos/WQK4dKLFpSg" target="_blank" rel="noopener">Mèo tam thể nằm trên mặt bàn trắng, nhìn sang bên</a>, ảnh của Ingrid Halim</li>
+        <li><span class="credits__use">Bạc Xỉu</span> <a href="https://unsplash.com/photos/ZY97RvOiAOA" target="_blank" rel="noopener">Mèo Xiêm mắt xanh nằm duỗi trên bàn gỗ trắng</a>, ảnh của Alex Meier</li>
+        <li><span class="credits__use">Mướp</span> <a href="https://unsplash.com/photos/296jorkJ0Ik" target="_blank" rel="noopener">Mèo mướp ngực trắng ngồi trên ghế sắt, phía trước là ly latte</a>, ảnh của Esra Afşar</li>
+        <li><span class="credits__use">Mè</span> <a href="https://unsplash.com/photos/wBQChhGiigQ" target="_blank" rel="noopener">Mèo đen ngực trắng ngồi ngược sáng bên cửa sổ</a>, ảnh của Tatiana Rodriguez</li>
+        <li><span class="credits__use">Đậu</span> <a href="https://unsplash.com/photos/4l4MrHRGlcU" target="_blank" rel="noopener">Mèo đồi mồi nằm phơi nắng, nhìn thẳng vào ống kính</a>, ảnh của Erica Lin</li>
+        <li><span class="credits__use">Bông</span> <a href="https://unsplash.com/photos/UxWy8Un2Mjc" target="_blank" rel="noopener">Mèo lông dài ngồi trong nắng bên cửa sổ, nhìn ra ngoài</a>, ảnh của Jonathan Ikemura</li>
+        <li><span class="credits__use">Nội quy</span> <a href="https://unsplash.com/photos/N_G2Sqdy9QY" target="_blank" rel="noopener">Một ngón tay đưa ra, chú mèo đen thò chân xuống chạm</a>, ảnh của Humberto Arellano</li>
+        <li><span class="credits__use">Đặt giờ</span> <a href="https://unsplash.com/photos/V4HxRGJnMdM" target="_blank" rel="noopener">Phòng có nhiều mèo nằm trên đệm hồng và cây leo</a>, ảnh của Raymond Yeung</li>
+        <li><span class="credits__use">Câu chuyện</span> <a href="https://unsplash.com/photos/4TQz9qHm0to" target="_blank" rel="noopener">Một con hẻm hẹp ở Sài Gòn, cuối hẻm có một chú mèo ngồi</a>, ảnh của Khanh Nguyen</li>
+        <li><span class="credits__use">Bảo trợ</span> <a href="https://unsplash.com/photos/nKzdB4FqPSY" target="_blank" rel="noopener">Bàn tay cho một bé mèo trắng lông dài ăn</a>, ảnh của Nguyen TP Hai</li>
+        <li><span class="credits__use">Hẻm (chờ nhà)</span> <a href="https://unsplash.com/photos/4IIJ-KAREng" target="_blank" rel="noopener">Mèo con trắng đốm vàng ngồi trên nền xi măng trong hẻm, phía sau là xe máy</a>, ảnh của Duong Ngan</li>
+        <li><span class="credits__use">Lạc (chờ nhà)</span> <a href="https://unsplash.com/photos/YfNJ_ehEzTc" target="_blank" rel="noopener">Mèo con mướp ngồi trên sàn gỗ, nhìn thẳng</a>, ảnh của Kylli Kittus</li>
+        <li><span class="credits__use">Cốm (chờ nhà)</span> <a href="https://unsplash.com/photos/bYro4oPxOOA" target="_blank" rel="noopener">Mèo con trắng cam đứng trên bàn, nhìn vào ống kính</a>, ảnh của Jozsef Hocza</li>
+        <li><span class="credits__use">Nếp (chờ nhà)</span> <a href="https://unsplash.com/photos/gfEvKCzVAfY" target="_blank" rel="noopener">Mèo trắng xám ngồi trên gờ cửa sổ, nhìn thẳng</a>, ảnh của Haberdoedas</li>
+<!-- /@credits -->
+      </ul>
+    </details>
+  </div>
+</footer>
+
+<div class="bookbar" id="bookbar">
+  <p class="bookbar__status" id="bookbarStatus">Mười hai bé, mỗi bé một giờ ngủ</p>
+  <a class="btn btn--primary" href="#dat-gio" data-book>Đặt giờ</a>
+</div>
+
+<dialog class="profile" id="profile" aria-labelledby="profileName">
+  <div class="profile__inner">
+    <button class="profile__close" type="button" data-close aria-label="Đóng hồ sơ">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </button>
+    <figure class="profile__photo"><img id="profileImg" alt="" width="640" height="800"></figure>
+    <div class="profile__body">
+      <p class="profile__no" id="profileNo"></p>
+      <h2 class="profile__name" id="profileName"></h2>
+      <p class="label__coat" id="profileCoat"></p>
+      <p class="profile__facts" id="profileFacts"></p>
+      <dl class="profile__meta">
+        <div><dt>Xuất xứ</dt><dd id="profileOrigin"></dd></div>
+        <div><dt>Giờ thức</dt><dd id="profileWake"></dd></div>
+      </dl>
+      <div class="schedule" aria-hidden="true">
+        <div class="schedule__bar" id="profileBar"></div>
+        <div class="schedule__ticks"><span>9:00</span><span>12:00</span><span>15:00</span><span>18:00</span><span>21:00</span></div>
+      </div>
+      <p class="profile__note" id="profileNote"></p>
+      <p class="label__status" id="profileStatus"></p>
+      <div class="profile__actions">
+        <button class="btn btn--primary" type="button" id="profileBook">Đặt giờ lúc bé thức</button>
+        <div class="profile__nav">
+          <button class="iconbtn" type="button" id="profilePrev" aria-label="Bé trước"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="iconbtn" type="button" id="profileNext" aria-label="Bé sau"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="catsheet" id="catSheet" aria-labelledby="catSheetTitle">
+  <div class="catsheet__inner">
+    <div class="catsheet__head">
+      <h2 class="catsheet__title" id="catSheetTitle">Mười hai bé</h2>
+      <button class="profile__close" type="button" data-close aria-label="Đóng danh mục">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <ul class="catsheet__list">
+<!-- @catsheet -->
+      <li><a class="catsheet__item" href="#be-bo" data-cat="bo"><img src="https://images.unsplash.com/photo-1789153432911-324e487acc51?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Bơ</span><span class="catsheet__state" data-status-short="bo"></span></a></li>
+      <li><a class="catsheet__item" href="#be-mit" data-cat="mit"><img src="https://images.unsplash.com/photo-1696995664102-455684f52be0?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.27&amp;fp-y=0.55" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Mít</span><span class="catsheet__state" data-status-short="mit"></span></a></li>
+      <li><a class="catsheet__item" href="#be-khoi" data-cat="khoi"><img src="https://images.unsplash.com/photo-1653828950828-ff635393f11d?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.6&amp;fp-y=0.55" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Khói</span><span class="catsheet__state" data-status-short="khoi"></span></a></li>
+      <li><a class="catsheet__item" href="#be-mun" data-cat="mun"><img src="https://images.unsplash.com/photo-1791024151040-487a9bf03172?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.56&amp;fp-y=0.5" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Mun</span><span class="catsheet__state" data-status-short="mun"></span></a></li>
+      <li><a class="catsheet__item" href="#be-sua" data-cat="sua"><img src="https://images.unsplash.com/photo-1766187521162-d5860ff53a71?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.72&amp;fp-y=0.55" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Sữa</span><span class="catsheet__state" data-status-short="sua"></span></a></li>
+      <li><a class="catsheet__item" href="#be-tieu" data-cat="tieu"><img src="https://images.unsplash.com/photo-1739553622517-0c6ae935b091?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.3&amp;fp-y=0.62" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Tiêu</span><span class="catsheet__state" data-status-short="tieu"></span></a></li>
+      <li><a class="catsheet__item" href="#be-che" data-cat="che"><img src="https://images.unsplash.com/photo-1698208842175-816639ec9ca3?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.66&amp;fp-y=0.5" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Chè</span><span class="catsheet__state" data-status-short="che"></span></a></li>
+      <li><a class="catsheet__item" href="#be-bacxiu" data-cat="bacxiu"><img src="https://images.unsplash.com/photo-1568309386325-ef86f13ac533?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.34&amp;fp-y=0.5" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Bạc Xỉu</span><span class="catsheet__state" data-status-short="bacxiu"></span></a></li>
+      <li><a class="catsheet__item" href="#be-muop" data-cat="muop"><img src="https://images.unsplash.com/photo-1762534883024-981d0cc58643?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.52" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Mướp</span><span class="catsheet__state" data-status-short="muop"></span></a></li>
+      <li><a class="catsheet__item" href="#be-me" data-cat="me"><img src="https://images.unsplash.com/photo-1584126421021-4d1e488e5469?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.52&amp;fp-y=0.5" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Mè</span><span class="catsheet__state" data-status-short="me"></span></a></li>
+      <li><a class="catsheet__item" href="#be-dau" data-cat="dau"><img src="https://images.unsplash.com/photo-1749762796526-e207c2cb8db4?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.4" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Đậu</span><span class="catsheet__state" data-status-short="dau"></span></a></li>
+      <li><a class="catsheet__item" href="#be-bong" data-cat="bong"><img src="https://images.unsplash.com/photo-1764708844823-00d2188dafd8?auto=format&amp;q=70&amp;w=96&amp;h=96&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.4&amp;fp-y=0.6" width="48" height="48" alt="" loading="lazy" decoding="async"><span class="catsheet__name">Bông</span><span class="catsheet__state" data-status-short="bong"></span></a></li>
+<!-- /@catsheet -->
+    </ul>
+  </div>
+</dialog>
+
+<div class="laser" id="laser" aria-hidden="true"></div>
+
+<script src="scrollcraft.js" defer></script>
+<script src="cats.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

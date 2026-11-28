@@ -1,0 +1,14 @@
+import path from 'node:path';
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(path.join(process.cwd(), 'package.json'))('playwright-core');
+const W = +(process.argv[2] || 1440), H = +(process.argv[3] || 900);
+const b = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+const ctx = await b.newContext({ viewport: { width: W, height: H }, isMobile: W < 768, hasTouch: W < 768 });
+const p = await ctx.newPage();
+await p.goto('http://localhost:4502/', { waitUntil: 'load' });
+await p.waitForTimeout(1500);
+const r = await p.evaluate(() => performance.getEntriesByType('resource').map((e) => [Math.round(e.transferSize / 1024), Math.round(e.encodedBodySize / 1024), Math.round(e.startTime), Math.round(e.duration), e.initiatorType, e.name.replace('https://images.unsplash.com/', 'U/').slice(0, 110)]).sort((a, b) => b[1] - a[1]));
+let tot = 0; r.forEach((x) => tot += x[1]);
+console.log('count', r.length, 'total KB(body)', tot);
+r.slice(0, 30).forEach((x) => console.log(x.join(' | ')));
+await b.close();

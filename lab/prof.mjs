@@ -1,0 +1,23 @@
+import path from 'node:path';
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(path.join(process.cwd(), 'package.json'))('playwright-core');
+const b = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } });
+const page = await ctx.newPage();
+const cdp = await ctx.newCDPSession(page);
+await page.goto('http://localhost:4502/', { waitUntil: 'networkidle' });
+await page.evaluate(() => { scrollTo(0, innerHeight); });
+await page.waitForTimeout(3000);
+await cdp.send('Performance.enable');
+await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
+const top = await page.evaluate(() => document.getElementById('bau-cua').offsetTop);
+const h = await page.evaluate(() => document.getElementById('bau-cua').offsetHeight);
+await page.evaluate((t) => scrollTo(0, t), top); await page.waitForTimeout(800);
+const m0 = Object.fromEntries((await cdp.send('Performance.getMetrics')).metrics.map((m) => [m.name, m.value]));
+await page.mouse.move(700, 450);
+for (let y = 0; y < h - 900; y += 120) { await page.mouse.wheel(0, 120); await page.waitForTimeout(16); }
+await page.waitForTimeout(300);
+const m1 = Object.fromEntries((await cdp.send('Performance.getMetrics')).metrics.map((m) => [m.name, m.value]));
+const d = (k) => +((m1[k] - m0[k]) * 1000).toFixed(0);
+console.log('ms in sill scroll: script', d('ScriptDuration'), 'style', d('RecalcStyleDuration'), 'layout', d('LayoutDuration'), 'task', d('TaskDuration'), 'styleCount', m1.RecalcStyleCount - m0.RecalcStyleCount, 'layoutCount', m1.LayoutCount - m0.LayoutCount);
+await b.close();

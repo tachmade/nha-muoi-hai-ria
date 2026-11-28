@@ -1,0 +1,14 @@
+import path from 'node:path';
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(path.join(process.cwd(), 'package.json'))('playwright-core');
+const b = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+await p.goto('http://localhost:4502/', { waitUntil: 'networkidle' });
+await p.evaluate(() => { document.querySelector('main').style.visibility = 'hidden'; document.querySelector('.topbar').style.visibility = 'hidden'; const r = document.getElementById('hour'); r.value = 900; r.dispatchEvent(new Event('input', { bubbles: true })); });
+await p.waitForTimeout(1200);
+console.log(await p.evaluate(() => { const l = getComputedStyle(document.querySelector('.sun__light')); return [l.maskImage.slice(0, 80), l.maskComposite, l.webkitMaskComposite, l.backgroundColor, getComputedStyle(document.querySelector('.sun')).opacity].join(' | '); }));
+await p.screenshot({ path: 'lab/sun-a.png' });
+await p.evaluate(() => { document.querySelector('.sun__bars').style.display = 'none'; document.querySelector('.sun__light').style.background = '#ff0000'; });
+await p.waitForTimeout(200);
+await p.screenshot({ path: 'lab/sun-b.png' });
+await b.close();

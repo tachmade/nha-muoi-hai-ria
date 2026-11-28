@@ -1,0 +1,10 @@
+import path from 'node:path';
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(path.join(process.cwd(), 'package.json'))('playwright-core');
+const b = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+await p.goto('http://localhost:4502/', { waitUntil: 'networkidle' });
+await p.waitForTimeout(1500);
+console.log(await p.evaluate(() => JSON.stringify({ sheets: [...document.styleSheets].map((s) => (s.href || 'inline').slice(0, 60) + ' media=' + s.media.mediaText), faces: [...document.fonts].map((f) => f.family + ' ' + f.style + ' ' + f.status).slice(0, 12), h1font: getComputedStyle(document.querySelector('h1')).fontFamily, woff: performance.getEntriesByType('resource').filter((e) => /gstatic/.test(e.name)).length })));
+await p.screenshot({ path: 'lab/fontcheck.png', clip: { x: 0, y: 250, width: 720, height: 300 } });
+await b.close();

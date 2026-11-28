@@ -1,0 +1,4 @@
+node_modules/
+# ảnh chụp và số liệu đo trong lab, chỉ giữ script
+lab/*
+!lab/*.mjs

@@ -1,0 +1,11 @@
+import path from 'node:path';
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(path.join(process.cwd(), 'package.json'))('playwright-core');
+const b = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+const p = await (await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true })).newPage();
+await p.goto('http://localhost:4502/nhan-nuoi.html', { waitUntil: 'networkidle' });
+await p.evaluate(() => document.querySelector('.print--sponsor').scrollIntoView({ block: 'center' }));
+await p.waitForTimeout(2000);
+console.log(await p.evaluate(() => { const i = document.querySelector('.print--sponsor img'); const r = i.getBoundingClientRect(); return JSON.stringify({ complete: i.complete, nw: i.naturalWidth, cls: i.className, op: getComputedStyle(i).opacity, w: r.width, h: r.height, src: i.currentSrc.slice(0, 90) }); }));
+await p.screenshot({ path: 'lab/sp-m.png' });
+await b.close();
